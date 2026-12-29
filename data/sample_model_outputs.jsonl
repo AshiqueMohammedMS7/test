@@ -1,0 +1,6 @@
+{"id": "org_mech_001", "text": "Claisen rearrangement proceeds via a concerted [3,3]-sigmatropic shift through a chair-like transition state; the allyl group migrates as the C\u2013O bond breaks and a new C\u2013C bond forms."}
+{"id": "thermo_001", "text": "\u0394H\u00b0rxn = \u22123268 kJ/mol of benzene (using enthalpies of formation and balanced stoichiometry). Strongly exothermic."}
+{"id": "electrochem_001", "text": "Ag+/Ag has the higher reduction potential and is the cathode; Cu is the anode. E\u00b0cell = 0.463 V."}
+{"id": "polymer_001", "text": "Tg increases with chain rigidity and decreases with free volume; bulky substituents raise Tg. Order: PMMA > polystyrene > polyethylene."}
+{"id": "smiles_001", "text": "Benzamide: NC(=O)c1ccccc1 ; anisole: COc1ccccc1. Canonicalization provides a unique string independent of atom ordering."}
+{"id": "rxn_eng_001", "text": "For first-order kinetics, CA/CA0 = exp(\u2212kt) = exp(\u22120.2*10) \u2248 0.135. About 13.5% remains."}
